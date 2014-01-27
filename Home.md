@@ -1,3 +1,3 @@
 Welcome to the HazardTrackingSystem wiki!
 
-[HazardReportForm]
+[[Hazard Report Form|HazardReportForm]]

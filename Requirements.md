@@ -19,4 +19,4 @@ event, or conditions found during testing are updated in the system safety data 
 
 ### Questions
 * Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
-* Is [[/standards/NS871913C_E.docx]] useful?
+* Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?

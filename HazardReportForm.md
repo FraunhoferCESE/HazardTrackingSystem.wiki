@@ -1,6 +1,6 @@
 # Data elements from existing hazard report forms
 
-## [NASA ELV Payload Safety Hazard Report Instructions - NF 1825](https://server-mpo.arc.nasa.gov/Services/NEFS/DCs/NEF_OtherData/NF1825.pdf)
+## [[NASA ELV Payload Safety Hazard Report Instructions - NF 1825|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NF1825 - ELV Payload Safety Hazard Report.pdf]]
 1. __Hazard report number__ - Identification of the HR number unique to the hazard title and Hazard Report. The number shall start with the year (two digit format) followed by the sequential numbering of specific Hazard Reports (two digits) followed by the first three letters of the payload project's acronym. For example, using the project MAVEN spacecraft, the corresponding number would be 13-01-MAV.
 1. __Initiation date__ - Enter the data of preparation of the HR. Use the month, day and year format (MM/DD/YYYY)
 1. __MISSION/PAYLOAD PROJECT NAME__: Enter the mission name (acronyms are acceptable) for which the HR is being written.
@@ -67,3 +67,4 @@ components labeled with levels of control and inhibits numbered.
 1. __APPLICABLE SAFETY REQUIREMENTS__: The detailing of safety requirements on the HR indicates what requirements are to be satisfied within the hazard controls. These requirements should be specified by document number and title, section/paragraph/sub-paragraph. In addition to listing safety requirements used to control the hazard, provide other requirements used as controls.
 1. __HAZARD TITLE__: The title should include a brief descriptive reference to the hazard to be addressed in the HR.
 10. __HAZARD CATEGORY & RISK LIKELIHOOD++: Mark the appropriate block for hazard category and risk likelihood (critical, catastrophic, marginal or negligible/frequent, reasonably probable, occasional, remote, extremely improbable) using the definitions provided in the figure below which is available in NASA-STD 8719.24 (Volume 1, figure 3.2) as well as AFSPCMAN 91-710.
+    [[/images/riskmatrix.png]]

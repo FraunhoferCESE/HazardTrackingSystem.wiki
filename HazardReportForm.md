@@ -9,31 +9,33 @@
 1. SYSTEM/SUBSYSTEM: Identify the system/subsystem within the payload. Any system details needed for a complete understanding of the system should be in the system description section of the payload
 Safety Data Package. Drawings and schematics should have relevant
 components labeled with levels of control and inhibits numbered.
-Combining System/Subsystems: System/Subsystem definitions should not cause subdivision of HR's. For example, the following two hazard titles
-address the same hazard but were incorrectly put on separate HR's because causes and controls were in separate subsystems.
-Subsystem Hazard
-Electrical “Inadvertent deployment of solar array caused by Electrical Components Failures”
-Ordnance “Inadvertent deployment of solar array caused by Pyrotechnic Firing”
-The required approach is to have one hazard title (and one report) for each hazard regardless of the number of subsystems or procedures involved.
-In this case, the appropriate HR title is “Inadvertent deployment of solar array.”
-The following is a suggested listing of systems with some of their typical subsystems. Other system and subsystem listings may be used as
-well.
-System Subsystem
-Structure A/B Clampband
-Power Battery, Solar Arrays, Electrical Distribution
-Communications Antennas, HGA
-Propulsion
-Guidance and Control Reaction Wheels
-Instrument Impact Boom, Doors, SWAVES Antennas
-Ordnance
-Hazardous Materials
-GSE Electrical Materials
-GSE Mechanical Materials
-System Interfaces S/C, Human, Facility
-Environmental
-Ionized Radiation
-Non-Ionized Radiation
-Propellants
-Mechanical
-Electrical/Electronics
-Human Factors
+    
+    Combining System/Subsystems: System/Subsystem definitions should not cause subdivision of HR's. For example, the following two hazard titles address the same hazard but were incorrectly put on separate HR's because causes and controls were in separate subsystems.
+
+        Subsystem        Hazard
+        Electrical       “Inadvertent deployment of solar array caused by Electrical Components Failures”
+        Ordnance         “Inadvertent deployment of solar array caused by Pyrotechnic Firing”
+
+    The required approach is to have one hazard title (and one report) for each hazard regardless of the number of subsystems or procedures involved. In this case, the appropriate HR title is “Inadvertent deployment of solar array.”
+
+    The following is a suggested listing of systems with some of their typical subsystems. Other system and subsystem listings may be used as well.
+
+        System                       Subsystem
+        Structure                    (A/B Clampband)
+        Power                        (Battery, Solar Arrays, Electrical Distribution)
+        Communications               (Antennas, HGA)
+        Propulsion
+        Guidance and Control         (Reaction Wheels)
+        Instrument                   (Impact Boom, Doors, SWAVES Antennas)
+        Ordnance
+        Hazardous Materials
+        GSE Electrical Materials
+        GSE Mechanical Materials
+        System Interfaces            (S/C, Human, Facility)
+        Environmental
+        Ionized Radiation
+        Non-Ionized Radiation
+        Propellants
+        Mechanical
+        Electrical/Electronics
+        Human Factors

@@ -1,0 +1,22 @@
+### Requirements
+* [SSS-011] "The provider shall trace, and maintain currency of, the relationships between software safety
+requirements and software-related system hazards, controls, conditions, and events."
+    - "The relationship of software safety requirements to hazards, controls, conditions and events is usual kept in the hazard or safety report and in the requirements document..."
+*[SSS-030] "The provider shall trace the identified safety critical software discrepancies, problems, and
+failures to the associated system-level hazard, FMEA or fault tree event (Requirement). [SSS-030] This could drive an update if a new contribution or control has been identified or a hazard report or reliability analysis needs to be modified as a result of the DR/PR."
+* [SSS-046] "From the software design analysis, the provider SMA shall assure and concur that the identified
+software-related hazards, conditions and events, are complete and the associated controls or inhibits are in the updated data products (Requirement). [SSS-046]" 
+* [SSS-049] "Based on the code analysis (referenced above), the provider shall update in the appropriate data
+products such as system safety analysis, requirements document, design document and verification document, any new and any changed software-related hazards, conditions, or events, along with the associated controls, mitigations, or inhibits (Requirement). [SSS-049]"
+* [SSS-050] "Based on the code analysis (referenced above), the provider SMA shall concur with any new and
+any changed software-related hazards, conditions, or events, along with the associated controls,
+mitigations, or inhibits in updated data products (Requirement). [SSS-050]"
+* [SSS-060] "The provider SMA shall ensure that any newly identified software contributions to hazards,
+event, or conditions found during testing are updated in the system safety data package (Requirement). [SSS-060]"
+* [SSS-061] "The provider shall collect the objective evidence (i.e., artifacts) that verifies the requirements within this Standard, the provider unique software safety requirements, safety features incorporated into the design, and any additional software safety requirements imposed by the contract, MOU, or MOA have been met (Requirement). [SSS-061]"
+    - "Evidence of the following are evaluated as part of the acceptance process: .... b. All controls for hazards, conditions, or events that require software implementation have been identified and properly implemented."
+
+
+### Questions
+* Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
+* Is [[/standards/NS871913C_E.docx]] useful?

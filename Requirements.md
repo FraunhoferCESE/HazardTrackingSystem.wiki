@@ -20,3 +20,10 @@ event, or conditions found during testing are updated in the system safety data 
 ### Questions
 * Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
 * Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?
+
+### Other
+* The [[Facility System Safety Guidebook|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA STD 8719.7 part 7 - Faciliy System Safety Guidebook.pdf]] notes four types of hazards. (Note: These aren't really hazards or types of hazards, but rather general categories of software causes of hazards.)
+    1. An undesired signal causes an unwanted event in the system functional process.
+    1. An undesired signal causes an out-of-sequence event.
+    1. An undesired signal prevents the occurrence of a needed event.
+    1. An undesired signal causes an event that in magnitude or direction is out of tolerance.

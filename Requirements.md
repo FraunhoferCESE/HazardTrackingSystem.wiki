@@ -40,3 +40,5 @@ event, or conditions found during testing are updated in the system safety data 
         - Performs analysis that impacts automatic or manual hazardous operations.
         - Verifies hardware or software hazard controls.
         - Can prevent safety-critical hardware or software from functioning properly."
+    * [[/images/hazardAnalysis.png]]
+    * 2.3 "System hazard controls should be traceable to system requirements. If controls identified by the PHA are not in the system specification, safety requirements to control the hazards should be added to that document, to assure that the software specification derived from the system specification will include the necessary safety requirements."

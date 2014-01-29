@@ -27,3 +27,16 @@ event, or conditions found during testing are updated in the system safety data 
     1. An undesired signal causes an out-of-sequence event.
     1. An undesired signal prevents the occurrence of a needed event.
     1. An undesired signal causes an event that in magnitude or direction is out of tolerance.
+* [[Software Safety Guidebook|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA GB 8719.13 - Software Safety Guidebook.pdf]] 
+    * 2.1.2 "Software, by itself, cannot injure you. But software does not exist by itself. It operates in an electronic system (computer) and often controls other hardware. Software is hazardous if it can directly lead to a hazard or is used to control a hazard.
+        - Hazardous software includes all software that is a hazard cause.
+        - Is a hazard control.
+        - Provides information upon which safety-critical decisions are made.
+        - Is used as a means of failure/fault detection."
+    * 2.1.3 "In summary, software is safety-critical if it performs any of the following:"
+        - Controls hazardous or safety-critical hardware or software.
+        - Monitors safety-critical hardware or software as part of a hazard control.
+        - Provides information upon which a safety-related decision is made.
+        - Performs analysis that impacts automatic or manual hazardous operations.
+        - Verifies hardware or software hazard controls.
+        - Can prevent safety-critical hardware or software from functioning properly."

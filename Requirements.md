@@ -42,3 +42,17 @@ event, or conditions found during testing are updated in the system safety data 
         - Can prevent safety-critical hardware or software from functioning properly."
     * [[/images/hazardAnalysis.png]]
     * 2.3 "System hazard controls should be traceable to system requirements. If controls identified by the PHA are not in the system specification, safety requirements to control the hazards should be added to that document, to assure that the software specification derived from the system specification will include the necessary safety requirements."
+    * F.3 "Typical elements in a hazard report are:
+        - **Hazard Description**. This describes a system hazard, such as an uncontrolled release of energy resulting in a mishap.
+        - **Safety Requirement**. This can be a hardware or software requirement and is usually a system level requirement. It can result in further flow-down to software functionality by identifying software Hazard Controls as described below.
+        - **Hazard Cause**. This is usually a fault or defect in hardware or software. Software causes include:
+            - Failure to detect a problem
+            - Failure to perform a function
+            - Performing a function at the wrong time, out of sequence, or when the program is in the wrong state
+            - Performing the wrong function
+            - Performing a function incompletely
+            - Failure to “pass along” information or messages
+        - **Hazard Control**. This is usually a design feature to control a hazard cause. The hazard control should be related to the applicable safety requirements cited by the hazard report. For example, where independence and fault tolerance are required, the hazard control block describes how the design meets these requirements.
+        - **Hazard Detection Method**. This is the means to detect imminent occurrence of a hazardous condition as indicated by recognizing unexpected values of measured parameters.
+        - **Safety Verification Method**. This identifies methods used to verify the validity of each Hazard Control. These methods include analysis, test, demonstration or inspection.
+        - **Status of Verification**. This identifies scheduled or actual start and completion dates of each verification item, and if the item is open or closed.

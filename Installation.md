@@ -41,7 +41,8 @@ Using java version [jdk1.7.0_51](http://www.oracle.com/technetwork/java/javase/d
 ![cmd output](http://i.imgur.com/i4lv97u.png?1?6679)
 2. Review the output of the atlas-version command and make sure mvn executable is called from the SDK.
 
-See step 3 [here](https://developer.atlassian.com/display/DOCS/Explore+the+Installed+SDK+and+the+atlas+Commands) for simple atlas command to try.
+### Step 3: Giving it a go.
+See step 3 [here](https://developer.atlassian.com/display/DOCS/Explore+the+Installed+SDK+and+the+atlas+Commands) for simple atlas command to try. Create their "helloworld" plugin.
 
 ## Part 3
 

@@ -1,5 +1,5 @@
 # Installation Guide for Windows
-Based on. - [Atlassian Guide ](https://developer.atlassian.com/display/DOCS/Set+up+the+SDK+Prerequisites+on+a+Windows+System). See their page for more in detail example.
+Based on. - [Atlassian Guide ](https://developer.atlassian.com/display/DOCS/Set+up+the+SDK+Prerequisites+on+a+Windows+System). See their page for more detailed instructions.
 
 Using java version [jdk1.7.0_51](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html), atlas sdk version [4.2.12](https://marketplace.atlassian.com/download/plugins/atlassian-plugin-sdk-windows) and Eclipse version [Indigo Service Release 2](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/indigosr2)
 

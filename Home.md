@@ -4,3 +4,4 @@ Welcome to the HazardTrackingSystem wiki!
 * [[Requirements and Features|Requirements]]
 * [[Safety Analysis documents - standards and guidebooks]]
 * [[Configurations]]
+* [[Installation]]

@@ -25,6 +25,7 @@ event, or conditions found during testing are updated in the system safety data 
 * We have the option to do Wiki-style markup on text fields. Do you think this would be helpful? The downsides are: 
     1. not all fields may be appropriate, so people might get confused if they go to a text box and can't use wiki
     1. some control characters may trigger the wiki editing, like *
+* HAMT VTL Verification Category - what is this? Is this necessary?
 
 ### Other
 * The [[Facility System Safety Guidebook|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA STD 8719.7 part 7 - Faciliy System Safety Guidebook.pdf]] notes four types of hazards. (Note: These aren't really hazards or types of hazards, but rather general categories of software causes of hazards.)

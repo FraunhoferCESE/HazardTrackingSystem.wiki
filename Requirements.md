@@ -1,5 +1,5 @@
-[[Use case analysis|Use cases]]
-[[Customer clarifications|Clarifications]]
+* [[Use case analysis|Use cases]]
+* [[Customer clarifications|Clarifications]]
 
 
 

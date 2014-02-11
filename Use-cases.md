@@ -66,22 +66,36 @@
 * How is the hazard number constructed? (The year in 2 digits format - two numbers - payload arconym) where the two numbers are 01 for the first HR and then 02 for the second one?
     - This is the recommended format, yes, but we will allow it to be flexible.
 
-##New Cause added to a HR.
+##UC-02 New Cause added to a HR.
+**Name:** Create a new cause.  
+**Actor:** A user.  
+**Precondition:** User has created a hazard report.  
+**Trigger:** None.  
+**Post-condition:** The new cause is added to the database.
 
-User has gone through the proccess of creating a HR, then he adds a cause to the HR. Inputs the cause number and then a description of the cause.
+###Success scenario
+1. User selects the option to create a new cause.
+2. The system presents the user with a blank cause form consisting of the following fields:
+    - Cause number.
+    - Cause description
+3. The system populates the form with following data:
+    - Cause number = in ascending order starting with 1.
+4. The user enters the cause description.
+5. The user saves the cause to the database.
+6. The system confirms the cause was saved.
 
-**Pre-condition: User has created a HR.**
-
-1. User adds a new cause to a HR.
-2. Enter the cause number (starts with 1 and then goes on in ascending order).
-3. Enters the cause description.
-
-**Post-condition: A new cause has been added to the HR.**
+###Exceptions: 
+* 4. The user doesn't enter the description
+    - 4.a The system informs the user that there is nothing to be saved. 
+* 5. The system cannot save the hazard report
+    - 5.a The system informs the user what is preventing the cause from being saved.
 
 ###Questions:
 * Should adding a new cause be possible within the form that creates the HR?
 * If not on the form itself where should adding a cause be done?
-* When user has finished his HR and input a few causes but then needs to add more causes, how should that be handled (a small form just to input causes or should the whole HR open up)? 
+* When user has finished his HR and input a few causes but then needs to add more causes, how should that be handled (a small form just to input causes or should the whole HR open up)?
+* Is there any other info needed here?
+
 
 ##New Control added to a HR.
 

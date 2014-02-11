@@ -1,6 +1,9 @@
-[[Use cases]]
+[[Use case analysis|Use cases]]
+[[Customer clarifications|Clarifications]]
 
-### Requirements
+
+
+### Software Safety Standard Requirements
 * [SSS-011] "The provider shall trace, and maintain currency of, the relationships between software safety
 requirements and software-related system hazards, controls, conditions, and events."
     - "The relationship of software safety requirements to hazards, controls, conditions and events is usual kept in the hazard or safety report and in the requirements document..."
@@ -19,13 +22,7 @@ event, or conditions found during testing are updated in the system safety data 
     - "Evidence of the following are evaluated as part of the acceptance process: .... b. All controls for hazards, conditions, or events that require software implementation have been identified and properly implemented."
 
 
-### Questions
-* Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
-* Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?
-* We have the option to do Wiki-style markup on text fields. Do you think this would be helpful? The downsides are: 
-    1. not all fields may be appropriate, so people might get confused if they go to a text box and can't use wiki
-    1. some control characters may trigger the wiki editing, like *
-* HAMT VTL Verification Category - what is this? Is this necessary?
+
 
 ### Other
 * The [[Facility System Safety Guidebook|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA STD 8719.7 part 7 - Faciliy System Safety Guidebook.pdf]] notes four types of hazards. (Note: These aren't really hazards or types of hazards, but rather general categories of software causes of hazards.)

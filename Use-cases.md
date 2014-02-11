@@ -24,13 +24,20 @@ created a hazard report.
 13. Enters hazard probability.
 14. Description of hazard.
 
-Post-condition: User has succefully created a new hazard report.
+Post-condition: User has successfully created a new hazard report.
+
+Alternative paths:
+
+* User starts working on a HR but the exsits the window before he finishes. Should the data be stored?
+* Should the data be saved on the fly? Or have the user press a button to either save or cancel?
+* What should happen if user inputs invalid data into a field? f.ex. types asdf into the date field?
+* Is the user required to complete all the fields before he is able to save the HR?
 
 Questions:
 
 * What happens if hazard number is incorrect?
 * What if user enters a hazard number  that already exists?
-* What if user enters a date previous than the current date is? f.ex 2/8/2014 but the current date is 
+* What if user enters a date previous than the current date is? f.ex. 2/8/2014 but the current date is 
 2/10/2014
 * What if there are multiple people creating the HR? Is the user able to add more people?
 * What is Applicable safety requiremenets? Is that something that has to be kept unique?

@@ -1,0 +1,6 @@
+* Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
+* Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?
+* We have the option to do Wiki-style markup on text fields. Do you think this would be helpful? The downsides are: 
+    1. not all fields may be appropriate, so people might get confused if they go to a text box and can't use wiki
+    1. some control characters may trigger the wiki editing, like *
+* HAMT VTL Verification Category - what is this? Is this necessary?

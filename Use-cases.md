@@ -7,7 +7,7 @@
 
 ### Success scenario
 1. The user selects the option to create a new hazard report
-2. The system presents the user with a blank hazard report form consisting of the following fields:
+2. The system presents the user with a blank hazard report form consisting of the [[following fields|HazardReportForm]]:
     - Hazard report #
     - HAzard report title
     - Initial Preparation Date

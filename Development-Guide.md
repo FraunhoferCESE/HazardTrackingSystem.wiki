@@ -1,3 +1,6 @@
+# JIRA SDK installation guide
+[[JIRA SDK installation guide|Installation]]
+
 # Development rules
 These guidelines must be adhered to by all developers.
 

@@ -13,16 +13,16 @@ created a hazard report.
 2. Enters the hazard report number.
 3. Enters the iniation date.
 4. Enters Mission/Payload project name.
-4.1. Enters the name of person responsible for creating the HR.
-5. Enter review phase.
-6. Enters the revision date.
-7. Identify the system/subsystem. (Optional)
-8. Hazard group. 
-9. Applicable safety requiremenets.
-10. Hazard Title.
-11. Hazard category.
-11.1. Enters hazard probability.
-12. Description of hazard.
+5. Enters the name of person responsible for creating the HR.
+6. Enter review phase.
+7. Enters the revision date.
+8. Identify the system/subsystem. (Optional)
+9. Hazard group. 
+10. Applicable safety requiremenets.
+11. Hazard Title.
+12. Hazard category.
+13. Enters hazard probability.
+14. Description of hazard.
 
 Post-condition: User has succefully created a new hazard report.
 

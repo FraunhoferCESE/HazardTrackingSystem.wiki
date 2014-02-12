@@ -6,6 +6,6 @@
 * Boldface indicates a required field
 * Primary keys are underlined.
 
-ERD Diagram [[PDF|files/ERD.pdf]] | [[Visio|files/ERD.vsd]]
+ER Diagram [[PDF|files/ERD.pdf]] | [[Visio|files/ERD.vsd]]
 
 [[images/ERD.png]]

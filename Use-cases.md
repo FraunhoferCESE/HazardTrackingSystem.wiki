@@ -97,44 +97,87 @@
 * Is there any other info needed here?
 
 
-##New Control added to a HR.
+##UC-03 New Control added to a HR.
 
-User has created a cause and adds a new control to it. Inputs the control number. Defines in what control group it is and then writes a description explaining the control.
+**Name:** Create a new control.  
+**Actor:** A user.  
+**Precondition:** User has created a HR.  
+**Trigger:** None.  
+**Post-condition:** The new control is saved to the system.     
 
-**Pre-condition: User has created a HR.**
+###Success scenario
+1. User selects the option to create a new control.
+2. The system presents the user with a blank control form consisting of the following fields:
+    - Control #
+    - Control group
+    - Description
+    - Field to associate a control with a verification.
+3. The system populats the form with the following data:
+    - Control # = in ascending order starting with 1.
+4. The user enters the control group and description.
+5. The user saves the control to the database.
+6. The system confirms the control was saved.
 
-1. User adds a new control to a cause.
-2. Enters the hazard control number (starts with 1 and then goes on in ascending order).  
-3. Enters the control group.
-4. Enter the description.
+###Exceptions:
+* 5. The system cannot save the hazard report.
+    - the system displays the error which is preventing the hazard report from being saved.
+    - the user should be presented with the control form he was previously working on.
 
-**Post-condition: A new control has been added.**
+###Alternats:
+* 4.a User may elect to not provide any information for the optional fields.
 
-###Questions:  
+###Questions:
 * How is the control number constructed? Should it be two numbers where the first refers the cause it's being added to? f.ex. 1.1 where the first number refers to the cause and the second is the number of control? If so how should it be handled if user wants to associate the control with more than one cause?
 * What if there are no causes, can you add a control then?
+    - Should be possible.
 * Can you add more control groups?
 * Where does the user input a control? In the same form as before? Maybe in a different tab of the form?
+* Should there be a default group for a control if the user doesn't define it?
+* Are you able to create a control without the description? (f.ex. define the group and to which verification to belongs and then come back to it)
 
-##New Verification is added.
+##UC-04 New Verification is added to a HR.
 
-User has created a control and adds a new verification to it. 
+**Name:** Create a new verification.  
+**Actor:** A user.  
+**Precondition:** User has created a HR.  
+**Trigger:** None.  
+**Post-condition:** The new verification is saved to the system.     
 
-**Pre-condition: User has created a HR.**
+###Success scenario
+1. User selects the option to create a new verification.
+2. The system presents the user with a blank verification form consisting of the following fields:
+    - Verification #.
+    - Which control the verification applies to.
+    - Description of verification.
+    - Verification type.
+    - Responsible party for the verification.
+    - Field to associate verification with a control.
+    - Estimated completion date.
+    - The verification  status.
+3. The system populates the form with the following data:
+    - Verification # = in ascending order starting with 1.
+    - Verification status = open.
+4. The user enters/edits any of the other data fields.
+5. The user saves the verification to the database.
+6. The system confirms the verification was saved to the database.
 
-1. User adds a new verification to a control.
-2. Enters the verification number (starts with 1 and then goes on in ascending order).
-3. User specifies to which control the verification applies to. 
-4. Input the verification status. 
+###Exceptions:
+* 5. The system cannot save the hazard report.
+    - the system displays the error which is preventing the hazard report from being saved.
+    - the user should be presented with the control form he was previously working on.
 
-**Post-condition: A new verification has been added.**
+###Alternats:
+* 4.a User may elect to not provide any information for the optional fields.
 
 ###Questions:
 * Is verification always linked to a control?
+    - Optimal answer is yes, but should be able to create a verification without linking it.
 * If verification is added but not linked to a control, is it possible to link it afterwards?
+    - Should be possible.
 * If it closed is it possible to open it again?
+* Should any fields be required?
 
-##Alternative paths - applies to all of it:
+##Questions related to how data is saved.
 * What if user inputs invalid data? f.ex types something into the date fields?
 * What if user starts working on a HR/Cause/Control but then exsits the window, should data be saved?
 * Should data be saved on the fly or should there be a button that allows the user to either save the data or cancel?

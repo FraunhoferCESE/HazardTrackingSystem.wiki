@@ -14,8 +14,7 @@
     * [[NASA NPR 7150.2A - Software Engineering Requirements|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA NPR 7150.2A - Software Engineering Requirements.pdf]]
     * [[NASA NPR 8715.3 - NASA General Safety Program Requirements|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA NPR 8715.3 - NASA General Safety Program Requirements.pdf]]
     * [[NASA NPR 8715.7 - ELV Payload Safety Program|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA NPR 8715.7 - ELV Payload Safety Program.pdf]]
-        * [[NASA STD 8719.24 ANNEX - ELV Payload Safety 
-Requirements|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA STD 8719.24 ANNEX - ELV Payload Safety Requirements.pdf]]
+        * [[NASA STD 8719.24 ANNEX - ELV Payload Safety Requirements|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NASA STD 8719.24 ANNEX - ELV Payload Safety Requirements.pdf]]
         * [[NF1825 - ELV Payload Safety Hazard Report|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NF1825 - ELV Payload Safety Hazard Report.pdf]]
 
 

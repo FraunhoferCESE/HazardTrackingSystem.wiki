@@ -179,6 +179,10 @@
 
 ##Questions related to how data is saved.
 * What if user inputs invalid data? f.ex types something into the date fields?
+    - The system should show a warning once the field loses focus. If the user attempts to save with Invalid data, the system should display errors and NOT save the information to the database, but keep all of the data in the form on the screen.
 * What if user starts working on a HR/Cause/Control but then exsits the window, should data be saved?
+    - Not to the main database tables, but we should have a "draft" storage of some sort that stays updated while the user is editing and can be used to retrieve incomplete forms in cases like this.
 * Should data be saved on the fly or should there be a button that allows the user to either save the data or cancel?
+    - Committing to the database should be an explicit Save button.
 * User see he misspelled something after saving the HR, how does he edit it?
+    - The save button should follow the Microsoft Word model -- the information is committed, but everything stays on the screen, along with a notification that the save was successful (or not). 

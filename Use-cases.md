@@ -99,14 +99,24 @@
     - 5.b The user should be presented with a cause form containing all of the information they previously entered.
 
 ###Alternates:
+* 4 The user elects to link to a cause in another hazard report
+    - 4.a The user selects the cause from another hazard report for this project.
+    - 4.b The system automatically populates the cause fields with the content from the linked hazard report
+    - 4.c The user can select an option to edit the linked cause.
+    - 4.d. The system displays a warning that any edits to the cause will be reflected in other hazard reports.
+    - 4.e. Return to step 6
 * 5.a The user may elect to not provide the description.
 * 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * Should adding a new cause be possible within the form that creates the HR?
+    - The user should be able to add a new hazards, cause, controls, and verifications all in one step.
 * If not on the form itself where should adding a cause be done?
+    - For now, let's present everything together. We may add a "Cause view" later that shows just a list of causes.
 * When user has finished his HR and input a few causes but then needs to add more causes, how should that be handled (a small form just to input causes or should the whole HR open up)?
+    - I think probably on the HR form. I think we need maybe a page with multiple tabs. We can do multiple pages as a last resort, but that won't be very elegant.
 * Is there any other info needed here?
+    - I don't think so.
 
 ##UC-03 New Control added to a HR.
 **Name:** Create a new control.  
@@ -139,17 +149,29 @@
     - 6.b The user should be presented with the control form he was previously working on.
 
 ###Alternats:
+* 4 The user elects to link to a control in another hazard report
+    - 4.a The user selects the control from another hazard report for this project.
+    - 4.b The system automatically populates the control fields with the content from the linked hazard report
+    - 4.c The user can select an option to edit the linked control.
+    - 4.d. The system displays a warning that any edits to the controlwill be reflected in other hazard reports.
+    - 4.e. Return to step 6
 * 5.a The user may elect to not provide the description.
 * 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * How is the control number constructed? Should it be two numbers where the first refers the cause it's being added to? f.ex. 1.1 where the first number refers to the cause and the second is the number of control? If so how should it be handled if user wants to associate the control with more than one cause?
+    - Yes, 1.1 where the first number is the cause and the second is the control.
+    - If a control is linked to more than one cause, use the number of the lowest-numbered cause.
 * What if there are no causes, can you add a control then?
-    - Should be possible.
+    - Yes.
 * Can you add more control groups?
+    - Yes, this field should have a list of existing options, but people should also be able to enter a new value.
 * Where does the user input a control? In the same form as before? Maybe in a different tab of the form?
+    - Yes, maybe in a different tab.
 * Should there be a default group for a control if the user doesn't define it?
+    - No.
 * Are you able to create a control without the description? (f.ex. define the group and to which verification to belongs and then come back to it)
+    - There probably needs to be SOMETHING, whether a description or title.
 
 ##UC-04 New Verification is added to a HR.
 **Name:** Create a new verification.  
@@ -186,16 +208,17 @@
     - 6.a The system displays the error which is preventing the verification from being saved.
     - 6.b The user should be presented with the control form he was previously working on.
 
-###Alternats:
+###Alternates:
 * 5.a User may elect to not provide any information for the optional fields.
 * 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * Is verification always linked to a control?
-    - Optimal answer is yes, but should be able to create a verification without linking it.
+    - The user should be able to create a verification without linking it.
 * If verification is added but not linked to a control, is it possible to link it afterwards?
-    - Should be possible.
+    - Yes.
 * If it closed is it possible to open it again?
+    - Yes.
 
 ##Questions related to how data is saved.
 * What if user inputs invalid data? f.ex types something into the date fields?

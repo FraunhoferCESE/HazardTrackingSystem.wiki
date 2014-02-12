@@ -2,7 +2,7 @@
 * [[JIRA SDK installation guide|Installation]]
 * [[Java 7 SDK|http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html]]
 * [[Eclipse IDE|http://www.eclipse.org/downloads/]]
-* [[Mockito mocking framework for Java|https://code.google.com/p/mockito/]]
+* [[Mockito - mocking framework for Java|https://code.google.com/p/mockito/]]
 
 ### Design rules
 1. MVC separation of concerns is strictly enforced.

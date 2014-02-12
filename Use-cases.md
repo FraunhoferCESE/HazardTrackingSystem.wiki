@@ -77,18 +77,30 @@
 1. User selects the option to create a new cause.
 2. The system presents the user with a blank cause form consisting of the following fields:
     - Cause number.
+    - Title.
     - Cause description
 3. The system populates the form with following data:
     - Cause number = in ascending order starting with 1.
-4. The user enters the cause description.
-5. The user saves the cause to the database.
-6. The system confirms the cause was saved.
+4. The user enters the cause title.
+5. The user enters/edits the rest of the fields.
+6. The user saves the cause to the database.
+7. The system confirms the cause was saved.
 
 ###Exceptions: 
-* 4. The user doesn't enter the description
-    - 4.a The system informs the user that there is nothing to be saved. 
-* 5. The system cannot save the hazard report
+* 4. The user doesn't enter the title
+    - 4.a The system informs the user that the title is required.
+    - 4.b The system allows the user to continue editing.
+* 6. The cause cannot be saved unless the title is specified.
+    - 6.a The system displays a notification that the title is required.
+    - 6.b The system does not save any changes.
+    - 6.c The system retains all previously entered data until the user navigates from the page or successfully saves the data
+* 7. The system cannot save the cause.
     - 5.a The system informs the user what is preventing the cause from being saved.
+    - 5.b The user should be presented with a cause form containing all of the information they previously entered.
+
+###Alternates:
+* 5.a The user may elect to not provide the description.
+* 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * Should adding a new cause be possible within the form that creates the HR?
@@ -96,9 +108,7 @@
 * When user has finished his HR and input a few causes but then needs to add more causes, how should that be handled (a small form just to input causes or should the whole HR open up)?
 * Is there any other info needed here?
 
-
 ##UC-03 New Control added to a HR.
-
 **Name:** Create a new control.  
 **Actor:** A user.  
 **Precondition:** User has created a HR.  
@@ -108,23 +118,29 @@
 ###Success scenario
 1. User selects the option to create a new control.
 2. The system presents the user with a blank control form consisting of the following fields:
-    - Control #
-    - Control group
-    - Description
+    - Control #.
+    - Title.
+    - Control group.
+    - Description.
     - Field to associate a control with a verification.
 3. The system populats the form with the following data:
     - Control # = in ascending order starting with 1.
-4. The user enters the control group and description.
-5. The user saves the control to the database.
-6. The system confirms the control was saved.
+4. The user enters the title.
+5. The user enters/edits the rest of the fields.
+6. The user saves the control to the database.
+7. The system confirms the control was saved.
 
 ###Exceptions:
-* 5. The system cannot save the hazard report.
-    - the system displays the error which is preventing the hazard report from being saved.
-    - the user should be presented with the control form he was previously working on.
+* 4. The user doesn't enter the title.
+    - 4.a The system informs the user that the title is required.
+    - 4.b The system allows the user to continue editing.
+* 7. The system cannot save the control.
+    - 6.a The system displays the error which is preventing the control from being saved.
+    - 6.b The user should be presented with the control form he was previously working on.
 
 ###Alternats:
-* 4.a User may elect to not provide any information for the optional fields.
+* 5.a The user may elect to not provide the description.
+* 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * How is the control number constructed? Should it be two numbers where the first refers the cause it's being added to? f.ex. 1.1 where the first number refers to the cause and the second is the number of control? If so how should it be handled if user wants to associate the control with more than one cause?
@@ -136,7 +152,6 @@
 * Are you able to create a control without the description? (f.ex. define the group and to which verification to belongs and then come back to it)
 
 ##UC-04 New Verification is added to a HR.
-
 **Name:** Create a new verification.  
 **Actor:** A user.  
 **Precondition:** User has created a HR.  
@@ -147,6 +162,7 @@
 1. User selects the option to create a new verification.
 2. The system presents the user with a blank verification form consisting of the following fields:
     - Verification #.
+    - Title.
     - Which control the verification applies to.
     - Description of verification.
     - Verification type.
@@ -157,17 +173,22 @@
 3. The system populates the form with the following data:
     - Verification # = in ascending order starting with 1.
     - Verification status = open.
-4. The user enters/edits any of the other data fields.
-5. The user saves the verification to the database.
-6. The system confirms the verification was saved to the database.
+4. The user enters the title.
+5. The user enters/edits the rest of the fields.
+6. The user saves the verification to the database.
+7. The system confirms the verification was saved to the database.
 
 ###Exceptions:
-* 5. The system cannot save the hazard report.
-    - the system displays the error which is preventing the hazard report from being saved.
-    - the user should be presented with the control form he was previously working on.
+* 4. The user doesn't enter the title.
+    - 4.a The system informs the user that the title is required.
+    - 4.b The system allows the user to continue editing.
+* 7. The system cannot save the verification.
+    - 6.a The system displays the error which is preventing the verification from being saved.
+    - 6.b The user should be presented with the control form he was previously working on.
 
 ###Alternats:
-* 4.a User may elect to not provide any information for the optional fields.
+* 5.a User may elect to not provide any information for the optional fields.
+* 7.a If the control is missing any fields required (title), this fields are listed along with a warning message.
 
 ###Questions:
 * Is verification always linked to a control?
@@ -175,7 +196,6 @@
 * If verification is added but not linked to a control, is it possible to link it afterwards?
     - Should be possible.
 * If it closed is it possible to open it again?
-* Should any fields be required?
 
 ##Questions related to how data is saved.
 * What if user inputs invalid data? f.ex types something into the date fields?

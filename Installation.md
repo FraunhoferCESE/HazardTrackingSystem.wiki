@@ -48,3 +48,5 @@ See step 3 [here](https://developer.atlassian.com/display/DOCS/Explore+the+Insta
 
 ### Step 1: Eclipse IDE
 [See Atlassian page for detailed instructions](https://developer.atlassian.com/display/DOCS/Set+Up+the+Eclipse+IDE+for+Windows#SetUptheEclipseIDEforWindows-Step4:InstalltheMavenEclipsePlugin). 
+
+If you still have trouble building due to Maven library dependencies, navigate to the HTS project folder and run `atlas-mvn eclipse:eclipse`

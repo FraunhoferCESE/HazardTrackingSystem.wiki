@@ -1,3 +1,12 @@
+# From 4/23 demo
+* What is the appropriate level of ownership for hazards? Cause level? Hazard level? Control level?
+* Should controls have owners/responsible parties?
+* What operations phases are needed?
+* Find out JIRA license size from respondees
+* Contact GSFC (Sue Sekira, Isaac MacGinnis) for JIRA configurations
+
+
+# Other
 * Should Causes and Controls and Verifications have a title?
 * Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
 * Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?

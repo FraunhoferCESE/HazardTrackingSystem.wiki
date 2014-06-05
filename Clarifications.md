@@ -1,3 +1,9 @@
+# For 6/10 demo
+* Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.
+** A cause is added to Hazard B?
+** A cause is removed from Hazard B?
+** A cause is modified in Hazard B?
+
 # From 4/23 demo
 * What is the appropriate level of ownership for hazards? Cause level? Hazard level? Control level?
 * Should controls have owners/responsible parties?

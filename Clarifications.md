@@ -3,6 +3,9 @@
 ** A cause is added to Hazard B?
 ** A cause is removed from Hazard B?
 ** A cause is modified in Hazard B?
+* When deleting a cause (or anything for that matter), do you want some minimum requirements for what goes in the deletion reason?
+* If you transfer a cause, do you want the owner to be editable?
+* When a cause is transferred, what would you like to see displayed? Original description? Transfer notes only? Transfer notes + original description?
 
 # From 4/23 demo
 * What is the appropriate level of ownership for hazards? Cause level? Hazard level? Control level?

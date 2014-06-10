@@ -1,7 +1,7 @@
 # For 6/10 demo
 * Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.
-** A cause is added to Hazard B?
-** A cause is removed from Hazard B?
+    * A cause is added to Hazard B?
+    * A cause is removed from Hazard B?
 ** A cause is modified in Hazard B?
 *** -> Nothing.
 *** -> In generated report, show which Hazards are going in and coming out.

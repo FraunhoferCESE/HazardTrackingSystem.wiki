@@ -2,15 +2,16 @@
 * Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.
     * A cause is added to Hazard B?
     * A cause is removed from Hazard B?
-** A cause is modified in Hazard B?
-*** -> Nothing.
-*** -> In generated report, show which Hazards are going in and coming out.
+    * A cause is modified in Hazard B?
+    * Chad: -> Do nothing. This review is a manual process based on the HR contents.
+        * -> In generated report, show which Hazards are going in and coming out.
 * When deleting a cause (or anything for that matter), do you want some minimum requirements for what goes in the deletion reason?
-** -> Not blank. Do you want categories for reasons of deletion?
+    * Chad -> Not blank. Categories for deletion are not necessary.
 * If you transfer a cause, do you want the owner to be editable?
+    * Not necessary, but you should be able to move one cause to another HR if it's more appropriate.
 * When a cause is transferred, what would you like to see displayed? Original description? Transfer notes only? Transfer notes + original description?
-** Show only: Title, Where it Came from, Comment, Jump To
-** Initiate IT request for JIRA sandbox. 
+    * Show only: Title, Where it Came from, Comment, Jump To
+* --> Chad: Initiate IT request for JIRA sandbox. May need to add NAMS request for IVV VPN access.
 
 ## Responses
 * Make "Add New Cause" block collapsible
@@ -23,9 +24,9 @@
 
 # From 4/23 demo
 * What is the appropriate level of ownership for hazards? Cause level? Hazard level? Control level?
-** Hazard level, or cause level.
+    * Hazard level, or cause level.
 * Should controls have owners/responsible parties?
-** -> No.
+    * -> No.
 
 # Other
 * Should Causes and Controls and Verifications have a title?

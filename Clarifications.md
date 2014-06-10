@@ -3,20 +3,33 @@
 ** A cause is added to Hazard B?
 ** A cause is removed from Hazard B?
 ** A cause is modified in Hazard B?
+*** -> Nothing.
+*** -> In generated report, show which Hazards are going in and coming out.
 * When deleting a cause (or anything for that matter), do you want some minimum requirements for what goes in the deletion reason?
+** -> Not blank. Do you want categories for reasons of deletion?
 * If you transfer a cause, do you want the owner to be editable?
 * When a cause is transferred, what would you like to see displayed? Original description? Transfer notes only? Transfer notes + original description?
+** Show only: Title, Where it Came from, Comment, Jump To
+** Initiate IT request for JIRA sandbox. 
+
+## Responses
+* Make "Add New Cause" block collapsible
+* Display deleted causes at the bottom in their own block. Give option to undelete.
+* Add button to automatically renumber causes.
+* When printing hazard docs, set reminder if automatically renumber.
+* Visual indication of a transferred cause
+* Change which fields are displayed based on whether it is a transfer or not.
+* Move a cause to a more appropriate hazard report
 
 # From 4/23 demo
 * What is the appropriate level of ownership for hazards? Cause level? Hazard level? Control level?
+** Hazard level, or cause level.
 * Should controls have owners/responsible parties?
-* What operations phases are needed?
-* Find out JIRA license size from respondees
-* Contact GSFC (Sue Sekira, Isaac MacGinnis) for JIRA configurations
-
+** -> No.
 
 # Other
 * Should Causes and Controls and Verifications have a title?
+** Cause - Yes. Controls & Verifications - no. 
 * Does this system have any need for the Safety Litmus test support, or is it assumed that everything covered in here is post-litmus test? Do we need to track anything, like how it passed the litmus test and for what reason for metrics purposes?
 * Is [[the list of common software contributors|https://github.com/FraunhoferCESE/HazardTrackingSystem/wiki/standards/NS871913C_E.docx]] from 8719.13C Appendix E useful?
 * We have the option to do Wiki-style markup on text fields. Do you think this would be helpful? The downsides are: 

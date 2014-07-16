@@ -37,3 +37,8 @@
     1. not all fields may be appropriate, so people might get confused if they go to a text box and can't use wiki
     1. some control characters may trigger the wiki editing, like *
 * HAMT VTL Verification Category - what is this? Is this necessary?
+
+# For August demo
+The "UI flow" of Transfers, for both Causes and Controls
+* Does the current implementation work for you?
+* Is the "default text" OK? 

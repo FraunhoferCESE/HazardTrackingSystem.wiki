@@ -1,3 +1,10 @@
+
+# For August demo
+The "UI flow" of Transfers, for both Causes and Controls
+* Does the current implementation work for you?
+* Is the "default text" OK? 
+* Who should the "Owner" of transferred causes be -- should it be set in the originating hazard report, or should it pull from the destination cause?
+
 # For 6/10 demo
 * Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.
     * A cause is added to Hazard B?
@@ -37,8 +44,3 @@
     1. not all fields may be appropriate, so people might get confused if they go to a text box and can't use wiki
     1. some control characters may trigger the wiki editing, like *
 * HAMT VTL Verification Category - what is this? Is this necessary?
-
-# For August demo
-The "UI flow" of Transfers, for both Causes and Controls
-* Does the current implementation work for you?
-* Is the "default text" OK? 

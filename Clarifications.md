@@ -1,9 +1,9 @@
-
 # For August demo
 The "UI flow" of Transfers, for both Causes and Controls
 * Does the current implementation work for you?
 * Is the "default text" OK? 
 * Who should the "Owner" of transferred causes be -- should it be set in the originating hazard report, or should it pull from the destination cause?
+* On the hazard report form the user navigates to either: 1) a Mission without any hazard; or 2) A Mission but does not select a specific hazard, what do you want to happen? Do you want an error message "Select a hazard", or do you want to be taken to the "View All" hazards page for that Mission.
 
 # For 6/10 demo
 * Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.

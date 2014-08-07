@@ -26,7 +26,7 @@
 * Add button to automatically renumber causes.
 * When printing hazard docs, set reminder to automatically renumber.
 * Visual indication of a transferred cause
-* Change which fields are displayed based on whether it is a transfer or not. (#126, #132, #145)
+* Change which fields are displayed based on whether it is a transfer or not. [#126](../issues/126)
 * Move a cause to a more appropriate hazard report
 
 # From 4/23 demo

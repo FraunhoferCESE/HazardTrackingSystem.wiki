@@ -4,6 +4,10 @@
 * [[Eclipse IDE|http://www.eclipse.org/downloads/]]
 * [[Mockito - mocking framework for Java|https://code.google.com/p/mockito/]]
 
+### Deployment
+1. In JIRA dashboard, Gear->Add-ons->Manage add-ons, select "hts" and Uninstall
+1. Click "Upload add-on" and add "hts-x.x-SNAPSHOP.jar"
+
 ### Design rules
 1. MVC separation of concerns is strictly enforced.
 

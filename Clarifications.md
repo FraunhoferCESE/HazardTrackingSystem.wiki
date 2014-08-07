@@ -13,7 +13,7 @@
     * Chad: -> Do nothing. This review is a manual process based on the HR contents.
         * -> In generated report, show which Hazards are going in and coming out.
 * When deleting a cause (or anything for that matter), do you want some minimum requirements for what goes in the deletion reason?
-    * Chad -> Not blank. Categories for deletion are not necessary.
+    * Chad -> Not blank. Categories for deletion are not necessary. [#122](../issues/122)
 * If you transfer a cause, do you want the owner to be editable?
     * *Feature:* Not necessary, but you should be able to move one cause to another HR if it's more appropriate.
 * When a cause is transferred, what would you like to see displayed? Original description? Transfer notes only? Transfer notes + original description?

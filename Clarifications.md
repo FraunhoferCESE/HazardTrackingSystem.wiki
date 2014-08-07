@@ -21,12 +21,12 @@
 * --> Chad: Initiate IT request for JIRA sandbox. May need to add NAMS request for IVV VPN access.
 
 ## Responses
-* Make "Add New Cause" block collapsible
-* Display deleted causes at the bottom in their own block. Give option to undelete.
-* Add button to automatically renumber causes.
-* When printing hazard docs, set reminder to automatically renumber.
+* Make "Add New Cause" block collapsible [#127](../issues/127)
+* Display deleted causes at the bottom in their own block. Give option to undelete. [#137](../issues/137)
+* Add button to automatically renumber causes. [#128](../issues/128)
+* When printing hazard docs, set reminder to automatically renumber. 
 * Visual indication of a transferred cause
-* Change which fields are displayed based on whether it is a transfer or not. [#126](../issues/126)
+* Change which fields are displayed based on whether it is a transfer or not. [#126](../issues/126) [#132](../issues/132) [#145](../issues/145)
 * Move a cause to a more appropriate hazard report
 
 # From 4/23 demo

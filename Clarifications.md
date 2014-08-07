@@ -1,10 +1,9 @@
 # For August demo
-The "UI flow" of Transfers, for both Causes and Controls
-* Does the current implementation work for you?
+* The "UI flow" of Transfers, for both Causes and Controls
 * Is the "default text" OK? 
 * Who should the "Owner" of transferred causes be -- should it be set in the originating hazard report, or should it pull from the destination cause?
-* On the hazard report form the user navigates to either: 1) a Mission without any hazard; or 2) A Mission but does not select a specific hazard, what do you want to happen? Do you want an error message "Select a hazard", or do you want to be taken to the "View All" hazards page for that Mission.
-* Should Rrview Phase, Risk Category, Risk Likelihood have default values?
+* Should Review Phase, Risk Category, Risk Likelihood have default values?
+* Review of hazard report document generation
 
 # For 6/10 demo
 * Scenario: Hazard A, Cause 1 is transferred to "all causes" in Hazard B. What should happen in the following scenarios w.r.t. notification of Hazard A author, hazard closing, etc.
@@ -16,7 +15,7 @@ The "UI flow" of Transfers, for both Causes and Controls
 * When deleting a cause (or anything for that matter), do you want some minimum requirements for what goes in the deletion reason?
     * Chad -> Not blank. Categories for deletion are not necessary.
 * If you transfer a cause, do you want the owner to be editable?
-    * Not necessary, but you should be able to move one cause to another HR if it's more appropriate.
+    * *Feature:* Not necessary, but you should be able to move one cause to another HR if it's more appropriate.
 * When a cause is transferred, what would you like to see displayed? Original description? Transfer notes only? Transfer notes + original description?
     * Show only: Title, Where it Came from, Comment, Jump To
 * --> Chad: Initiate IT request for JIRA sandbox. May need to add NAMS request for IVV VPN access.
@@ -25,9 +24,9 @@ The "UI flow" of Transfers, for both Causes and Controls
 * Make "Add New Cause" block collapsible
 * Display deleted causes at the bottom in their own block. Give option to undelete.
 * Add button to automatically renumber causes.
-* When printing hazard docs, set reminder if automatically renumber.
+* When printing hazard docs, set reminder to automatically renumber.
 * Visual indication of a transferred cause
-* Change which fields are displayed based on whether it is a transfer or not.
+* Change which fields are displayed based on whether it is a transfer or not. (#126, #132, #145)
 * Move a cause to a more appropriate hazard report
 
 # From 4/23 demo

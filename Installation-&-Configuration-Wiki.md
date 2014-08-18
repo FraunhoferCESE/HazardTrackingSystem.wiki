@@ -6,6 +6,9 @@
 * Java SE version 1.6 or newer
     *  The plugin was developed on version 1.7
 
+# Download
+https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.1-alpha.1
+
 # Deployment
 **Note: This deployment guide assumes that you have a running instance of JIRA.**
   

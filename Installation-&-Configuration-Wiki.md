@@ -1,8 +1,10 @@
 # System Requirements
-* Atlassian JIRA (version 5.x)
-  *  The plugin was developed on version 6.1.7
-* Java SE (version 1.6 and newer)
-  *  The plugin was developed on version 1.7
+
+* Atlassian JIRA 6.x
+    * The plugin was developed on 6.1.7 and is untested on previous versions.
+    * Due to major UI changes in JIRA, it is unlikely the plugin will be supported before 5.0.
+* Java SE version 1.6 or newer
+    *  The plugin was developed on version 1.7
 
 # Deployment
 **Note: This deployment guide assumes that you have a running instance of JIRA.**

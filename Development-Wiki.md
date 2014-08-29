@@ -18,4 +18,5 @@ This wiki provides information related to the development of the SARP Hazard Tra
 
 ### Developers
 * [Lucas Layman](https://github.com/llayman)
+* [Brynjar Bragasson](https://github.com/brysbra)
 * [Arnar Skulasson](https://github.com/Addips)

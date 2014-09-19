@@ -1,3 +1,6 @@
+# September
+* Regarding document generation. Right now, Mission Phases is an attribute of the Hazard, but not individual Causes. We need to verify with Chad and company if they want mission phases for Causes.
+
 # For August demo
 * The "UI flow" of Transfers, for both Causes and Controls
 * Is the "default text" OK? 

@@ -3,7 +3,7 @@
 The JIRA Hazard Tracking System (HTS) integrates with JIRA's built-in issue management. To create hazard using the HTS, you must first have a JIRA Project and parent Issue.
 
 1. Create a new JIRA Project of the type "JIRA Classic"
-    * The Hazard issue type associated with "JIRA Classic" projects by default. Your JIRA administrator can associate the Hazard issue type with other project types.
+    * The Hazard issue type associated with "JIRA Classic" projects by default. Your JIRA administrator can associate the Hazard issue type with other project types. [[images/project_type.png]]
 2. Create a new Issue for your project where Issue Type = Task. For example, Create a new Task named "Hazard Analysis".
 3. Open the new Task. Select More->Create Subtask
 4. Choose Task Type = Hazard. Some new fields pertaining to hazards will appear (Hazard Title and Hazard Number). These fields are optional.

@@ -7,7 +7,7 @@
     *  The plugin was developed on version 1.8
 
 # Download
-The HTS plugin is available as a JAR file at: https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.1-alpha.1
+The HTS plugin is available as a JAR file at: https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha
 
 # Deployment
 **Note: This deployment guide assumes that you have a running instance of JIRA.**

@@ -3,8 +3,8 @@
 * Atlassian JIRA 6.x
     * The plugin was developed on 6.1.7 and is untested on previous versions.
     * Due to major UI changes in JIRA, it is unlikely the plugin will be supported before 5.0.
-* Java SE version 1.6 or newer
-    *  The plugin was developed on version 1.7
+* Java SE version 1.7 or newer
+    *  The plugin was developed on version 1.8
 
 # Download
 The HTS plugin is available as a JAR file at: https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.1-alpha.1

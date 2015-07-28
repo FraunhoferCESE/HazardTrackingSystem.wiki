@@ -15,3 +15,6 @@ The JIRA Hazard Tracking System (HTS) integrates with JIRA's built-in issue mana
 * To create a new hazard, you must always create a new Hazard subtask in the JIRA issue tracker
 * Permissions to view Hazards in the HTS are based on your permission to View and Edit issues in the parent JIRA project.
 
+# Reporting issues
+* Bugs, enhancement requests, and other issues can be created directly on GitHub here: https://github.com/FraunhoferCESE/hts-issues/issues/new (requires a GitHub account)
+

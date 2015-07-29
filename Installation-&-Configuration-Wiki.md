@@ -1,12 +1,12 @@
 # System Configuration & Download
 
-* For JIRA version 6.1.9
-    * Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha-6.1.9
-    * Java version 1.7 required (may be incompatible with Java 1.8 due to dependencies in this version of JIRA)
-* For JIRA version 6.3.15
-    * Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha
-    * Java 1.7 or 1.8
-* Due to major UI changes in JIRA, it is unlikely the plugin will be supported before 5.0.
+## For JIRA version 6.1.9
+* Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha-6.1.9
+* Java version 1.7 required (may be incompatible with Java 1.8 due to dependencies in this version of JIRA)
+## For JIRA version 6.3.15
+* Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha
+* Java 1.7 or 1.8
+
 
 # Deployment
 **Note: This deployment guide assumes that you have a running instance of JIRA.**

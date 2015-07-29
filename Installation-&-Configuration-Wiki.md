@@ -3,6 +3,7 @@
 ## For JIRA version 6.1.9
 * Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha-6.1.9
 * Java version 1.7 required (may be incompatible with Java 1.8 due to dependencies in this version of JIRA)
+
 ## For JIRA version 6.3.15
 * Download https://github.com/FraunhoferCESE/HazardTrackingSystem/releases/tag/v0.2-alpha
 * Java 1.7 or 1.8

@@ -1,5 +1,3 @@
-#Beta Testing Instructions
-
 ##Beta testing URL
 * http://hts.fc-md.umd.edu:8080/jira
 

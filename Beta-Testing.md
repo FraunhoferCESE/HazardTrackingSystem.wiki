@@ -19,10 +19,10 @@ The JIRA Hazard Tracking System (HTS) integrates with JIRA's built-in issue mana
 * Permissions to view Hazards in the HTS are based on your permission to View and Edit issues in the parent JIRA project.
 
 # Reporting issues
-* Please distinguish between: Bugs, Must-Have enhancements, Really-Nice enhancements, and Everything Else
 * Report bugs, enhancement requests, and other issues either:
     * via email to llayman@fc-md.umd.edu 
     * directly on GitHub here: https://github.com/FraunhoferCESE/hts-issues/issues/new (requires a GitHub account)
+* Please distinguish between: Bugs, Must-Have enhancements, Really-Nice enhancements, and Everything Else
 * You can find a list of current features to be considered here: https://github.com/FraunhoferCESE/hts-issues/issues/. 
     * Select the `Labels` dropdown and then select `Features`. Features are high level. You can see small enhancements by selects `Labels -> Enchancements`. 
-    * Selecting `Milestones -> M8 will show you items that are guaranteed to be implemented for delivery.
+    * Selecting `Milestones -> M8` will show you items that are guaranteed to be implemented for delivery.
